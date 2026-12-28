@@ -1,0 +1,28 @@
+name: Tests
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    env:
+      LEAD_PROVIDER: mock
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install '.[dev]'
+      - run: python -m pytest -q
+      - name: Replay the installed CLI against the same ledger
+        run: |
+          lead-agent run examples/companies.json > first.json
+          lead-agent run examples/companies.json > replay.json
+          diff -u examples/sample-output.json first.json
+          diff -u first.json replay.json
