@@ -1,10 +1,20 @@
 # Lead Intelligence Agent
 
-**5 fictional records → 4 matches → 3 companies → 1 delivered, 1 for review, 1 rejected.** Replay the batch and the sales inbox still contains one lead.
+[**Open the interactive demo →**](https://roxy3221.github.io/lead-intelligence-agent/) · No sign-in or API key required.
+
+Try approving Copper Thistle. Open the sales inbox, replay the run and check that the same lead arrives only once.
+
+**CLI sample** · **5 fictional records → 4 matches → 3 companies → 1 delivered, 1 for review, 1 rejected.** Replay the batch and the sales inbox still contains one lead.
 
 A sales rep wants companies opening new sales offices. A keyword search also finds stationery updates and plans that may never happen. This workflow checks who took the action and whether it happened before sending a lead.
 
 **Production context.** The original system processed **30,619 records for 4 sales teams**. This independent, anonymized demo uses fictional data and contains no employer code.
+
+## Browser demo
+
+The [workspace](docs/) combines both fictional batches. It runs discovery, deduplication, budget checks, approval and CSV export in your browser tab. The [exporter](tools/export_demo.py) generates evidence and scores with the Python mock provider. The local service below adds SQLite persistence, worker leases and the optional chat model.
+
+After installation, regenerate fixtures with `python tools/export_demo.py` and check browser logic with `node --test tools/test_demo.cjs` (Node 20+).
 
 ## Run locally
 
