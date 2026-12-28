@@ -34,13 +34,13 @@ document.querySelectorAll('[data-icon]').forEach(el => el.outerHTML = icon(el.da
 
 // Distinct marks make it easier to follow the same fictional entity across views.
 const symbols = {
-  latticekite: ['#ebf0ff', '#355fe9', '<path d="M3 12 13 3h13L16 12zm6 8 9-9h12l-10 9zM3 14l6 7v8L3 22z"/>'],
-  copperthistle: ['#fff1e3', '#e37226', Array.from({length: 12}, (_,i) => `<path transform="rotate(${30*i} 16 16)" d="M16 2q4 3 0 12-4-9 0-12"/>`).join('')],
-  velvetspindle: ['#f2edff', '#8858dd', '<path d="M2 7q7-7 14 3t14-3q-7 20-14 10T2 7m0 10q7-7 14 3t14-3q-7 20-14 10T2 17"/>'],
-  mallowfinch: ['#e4f6f3', '#138778', '<path d="M3 7q13 0 14 11Q21 4 30 4q0 18-15 20Q5 23 3 7M7 29l8-4 2 4z"/>'],
-  ochretern: ['#fff4db', '#d99912', '<path d="M2 26 14 3h6L8 26zm9 0 10-19 3 6-7 13zm9 0 6-11 5 11z"/>'],
-  silverbobbin: ['#e6f4fd', '#2784ba', '<path d="m16 2 14 7-14 7L2 9zM2 13l14 7 14-7v5l-14 7-14-7zm0 8 14 7 14-7v3l-14 7-14-7z"/>'],
-  marblegull: ['#edf0f5', '#657393', '<path d="M2 26V6l14 11L30 6v20h-7v-7l-7 6-7-6v7z"/>']
+  latticekite: ['#192951', '#82acff', '<path d="M3 12 13 3h13L16 12zm6 8 9-9h12l-10 9zM3 14l6 7v8L3 22z"/>'],
+  copperthistle: ['#39251f', '#ff9b56', Array.from({length: 12}, (_,i) => `<path transform="rotate(${30*i} 16 16)" d="M16 2q4 3 0 12-4-9 0-12"/>`).join('')],
+  velvetspindle: ['#2c2248', '#b696ff', '<path d="M2 7q7-7 14 3t14-3q-7 20-14 10T2 7m0 10q7-7 14 3t14-3q-7 20-14 10T2 17"/>'],
+  mallowfinch: ['#103430', '#4cd8be', '<path d="M3 7q13 0 14 11Q21 4 30 4q0 18-15 20Q5 23 3 7M7 29l8-4 2 4z"/>'],
+  ochretern: ['#352c1d', '#ffd169', '<path d="M2 26 14 3h6L8 26zm9 0 10-19 3 6-7 13zm9 0 6-11 5 11z"/>'],
+  silverbobbin: ['#162e42', '#66cfff', '<path d="m16 2 14 7-14 7L2 9zM2 13l14 7 14-7v5l-14 7-14-7zm0 8 14 7 14-7v3l-14 7-14-7z"/>'],
+  marblegull: ['#252b3a', '#b1bfd7', '<path d="M2 26V6l14 11L30 6v20h-7v-7l-7 6-7-6v7z"/>']
 };
 function symbol(job) {
   const [bg, color, shape] = symbols[job.domain.split('.')[0]];

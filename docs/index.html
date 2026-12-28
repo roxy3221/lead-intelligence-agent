@@ -3,30 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f8fc">
+  <meta name="theme-color" content="#07080f">
   <meta name="description" content="Review a sales expansion signal, approve a lead and retry delivery in Roxy Zhang’s interactive lead intelligence demo. Fictional records, no sign-in.">
   <title>Lead Intelligence Agent · Roxy Zhang</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23224de3'/%3E%3Cpath fill='white' d='M6 24 16 7h6L12 24zm9 0L25 7h6L21 24z'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Crect%20width%3D%2224%22%20height%3D%2224%22%20rx%3D%225%22%20fill%3D%22%2307080f%22/%3E%3Cpath%20d%3D%22M3%2019%2010%205h6a4%204%200%200%201%200%208h-5l6%206M9%2019l3-6%22%20stroke%3D%22%232ec4b6%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20fill%3D%22none%22/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="styles.css?v=portfolio-demo">
   <script src="packets.js" defer></script>
   <script src="workflow.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=portfolio-demo" defer></script>
 </head>
 <body>
   <a href="#content" class="skip">Skip to workspace</a>
   <header>
     <div class="wrap header-row">
-      <div class="brand">
-        <svg aria-hidden="true" width="34" height="34" viewBox="0 0 36 36" fill="#274feb">
-          <path d="M1 26 14 4h7L8 26z"/><path d="M11 26 24 4h7L18 26z" fill="#4a73ff"/><path d="M21 26 28 14h7l-7 12z" fill="#89a6ff"/>
-        </svg>Lead Intelligence
-      </div>
+      <a class="brand" href="/" aria-label="Roxy Zhang home"><svg class="monogram" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19 10 5h6a4 4 0 0 1 0 8h-5l6 6M9 19l3-6"/></svg><span>ROXY ZHANG</span></a>
       <nav aria-label="Demo workspace">
         <button data-act="queue">Review queue <span id="pending"></span></button>
         <button data-act="inbox">Sales inbox <span id="sent"></span></button>
         <button data-act="trace">Run trace</button>
       </nav>
       <div class="links">
+        <a class="portfolio" href="/#projects" aria-label="Back to portfolio case study"><i data-icon="arrow"></i>Portfolio</a>
         <button data-act="help" aria-label="How it works"><i data-icon="help"></i><span>How it works</span></button>
         <a target="_blank" rel="noopener" class="github" aria-label="GitHub repository" href="https://github.com/roxy3221/lead-intelligence-agent"><i data-icon="git"></i><span>GitHub</span><i data-icon="out"></i></a>
       </div>
@@ -35,6 +35,7 @@
   <main id="content" tabindex="-1">
     <div class="hero">
       <div class="wrap">
+        <div class="context">Lead Intelligence Agent <span>Fictional data</span></div>
         <h1 id="title">Sales expansion leads</h1>
         <p id="subtitle">Check who’s opening a sales office and decide which leads to deliver.</p>
         <div class="actions">
@@ -54,7 +55,7 @@
       </div>
     </div>
   </main>
-  <footer class="wrap"><a target="_blank" rel="noopener" href="https://roxy3221.github.io/">Built by Roxy Zhang <i data-icon="out"></i></a></footer>
+  <footer class="wrap"><a href="/#architecture">View architecture <i data-icon="arrow"></i></a></footer>
   <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
 </body>
 </html>
