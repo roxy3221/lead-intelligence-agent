@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lead-intelligence-agent"
+version = "0.1.0"
+description = "An evidence-gated sales research workflow with a durable SQLite delivery ledger"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Roxy Zhang"}]
+dependencies = [
+    "fastapi>=0.128.8,<0.129",
+    "pydantic>=2.12,<3",
+    "httpx>=0.27,<0.29",
+    "uvicorn>=0.30,<1",
+]
+
+[project.urls]
+Portfolio = "https://roxy3221.github.io/"
+Author = "https://github.com/roxy3221"
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "anyio>=4,<5"]
+
+[project.scripts]
+lead-agent = "lead_intelligence.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
