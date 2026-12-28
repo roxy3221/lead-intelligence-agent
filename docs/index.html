@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="Review a sales expansion signal, approve a lead and retry delivery in Roxy Zhang’s interactive lead intelligence demo. Fictional records, no sign-in.">
+  <title>Lead Intelligence Agent · Roxy Zhang</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23224de3'/%3E%3Cpath fill='white' d='M6 24 16 7h6L12 24zm9 0L25 7h6L21 24z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="packets.js" defer></script>
+  <script src="workflow.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a href="#content" class="skip">Skip to workspace</a>
+  <header>
+    <div class="wrap header-row">
+      <div class="brand">
+        <svg aria-hidden="true" width="34" height="34" viewBox="0 0 36 36" fill="#274feb">
+          <path d="M1 26 14 4h7L8 26z"/><path d="M11 26 24 4h7L18 26z" fill="#4a73ff"/><path d="M21 26 28 14h7l-7 12z" fill="#89a6ff"/>
+        </svg>Lead Intelligence
+      </div>
+      <nav aria-label="Demo workspace">
+        <button data-act="queue">Review queue <span id="pending"></span></button>
+        <button data-act="inbox">Sales inbox <span id="sent"></span></button>
+        <button data-act="trace">Run trace</button>
+      </nav>
+      <div class="links">
+        <button data-act="help" aria-label="How it works"><i data-icon="help"></i><span>How it works</span></button>
+        <a target="_blank" rel="noopener" class="github" aria-label="GitHub repository" href="https://github.com/roxy3221/lead-intelligence-agent"><i data-icon="git"></i><span>GitHub</span><i data-icon="out"></i></a>
+      </div>
+    </div>
+  </header>
+  <main id="content" tabindex="-1">
+    <div class="hero">
+      <div class="wrap">
+        <h1 id="title">Sales expansion leads</h1>
+        <p id="subtitle">Check who’s opening a sales office and decide which leads to deliver.</p>
+        <div class="actions">
+          <button class="btn primary" data-act="configure"><i data-icon="play"></i>New run</button>
+          <button class="btn" data-act="replay"><i data-icon="repeat"></i>Replay run</button>
+          <button class="btn hidden" data-act="export" id="export"><i data-icon="down"></i>Export CSV</button>
+        </div>
+      </div>
+    </div>
+    <div class="wrap workspace">
+      <noscript>This demo needs JavaScript. <a href="https://github.com/roxy3221/lead-intelligence-agent">Open the Python repository</a>.</noscript>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div id="view"></div>
+      <div class="bottom">
+        <div><span class="dot"></span>Interactive demo <span class="sep">·</span> Fictional data <span class="sep">·</span> Mock model</div>
+        <button class="reset" data-act="reset"><i data-icon="reset"></i> Reset demo</button>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap"><a target="_blank" rel="noopener" href="https://roxy3221.github.io/">Built by Roxy Zhang <i data-icon="out"></i></a></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>
