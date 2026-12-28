@@ -1,0 +1,79 @@
+{
+  "run_id": "alder-bay",
+  "inputs": 5,
+  "matched": 4,
+  "duplicates": 1,
+  "jobs": 3,
+  "counts": {
+    "delivered": 1,
+    "review": 1,
+    "rejected": 1
+  },
+  "usage": {
+    "calls": 6,
+    "tokens_reserved": 7373,
+    "token_cap": 15000,
+    "cost_reserved_micros": 14746,
+    "cost_cap_micros": 30000
+  },
+  "results": [
+    {
+      "job_id": 1,
+      "domain": "latticekite.example",
+      "status": "delivered",
+      "finding": {
+        "company": "Lattice Kite",
+        "domain": "latticekite.example",
+        "signal": "opened a sales office in Alder Bay to serve overseas customers",
+        "quote": "We opened a sales office in Alder Bay to serve overseas customers."
+      },
+      "verdict": {
+        "relevance": 2,
+        "specificity": 2,
+        "commitment": 2,
+        "rationale": "Sales activity underway.",
+        "score": 6,
+        "route": "deliver"
+      }
+    },
+    {
+      "job_id": 2,
+      "domain": "copperthistle.example",
+      "status": "review",
+      "evidence": "We plan to open a sales office in Alder Bay.",
+      "finding": {
+        "company": "Copper Thistle",
+        "domain": "copperthistle.example",
+        "signal": "plan to open a sales office in Alder Bay",
+        "quote": "We plan to open a sales office in Alder Bay."
+      },
+      "verdict": {
+        "relevance": 1,
+        "specificity": 2,
+        "commitment": 1,
+        "rationale": "Planned sales activity.",
+        "score": 4,
+        "route": "review"
+      }
+    },
+    {
+      "job_id": 3,
+      "domain": "velvetspindle.example",
+      "status": "rejected",
+      "finding": {
+        "company": "Velvet Spindle",
+        "domain": "velvetspindle.example",
+        "signal": "updated our office stationery",
+        "quote": "We updated our office stationery."
+      },
+      "verdict": {
+        "relevance": 0,
+        "specificity": 0,
+        "commitment": 0,
+        "rationale": "No affirmative sales expansion signal.",
+        "score": 0,
+        "route": "reject"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "run_id": "alder-bay",
+  "query": "office",
+  "token_cap": 15000,
+  "cost_cap_micros": 30000,
+  "companies": [
+    {
+      "name": "Lattice Kite",
+      "domain": "latticekite.example",
+      "evidence": "We opened a sales office in Alder Bay to serve overseas customers."
+    },
+    {
+      "name": "Lattice Kite",
+      "domain": "WWW.LatticeKite.Example.",
+      "evidence": "We opened a sales office in Alder Bay to serve overseas customers."
+    },
+    {
+      "name": "Copper Thistle",
+      "domain": "copperthistle.example",
+      "evidence": "We plan to open a sales office in Alder Bay."
+    },
+    {
+      "name": "Velvet Spindle",
+      "domain": "velvetspindle.example",
+      "evidence": "We updated our office stationery."
+    },
+    {
+      "name": "Marble Gull",
+      "domain": "marblegull.example",
+      "evidence": "We are testing a new label printer."
+    }
+  ]
+}

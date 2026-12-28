@@ -1,0 +1,21 @@
+{
+  "run_id": "evidence-checks",
+  "query": "office",
+  "companies": [
+    {
+      "name": "Mallow Finch",
+      "domain": "mallowfinch.example",
+      "evidence": "Copper Thistle opened a sales office in Alder Bay to serve overseas customers."
+    },
+    {
+      "name": "Ochre Tern",
+      "domain": "ochretern.example",
+      "evidence": "We didn’t open a sales office in Alder Bay to serve overseas customers."
+    },
+    {
+      "name": "Silver Bobbin",
+      "domain": "silverbobbin.example",
+      "evidence": "We plan to open a sales office in Alder Bay to serve overseas customers."
+    }
+  ]
+}
